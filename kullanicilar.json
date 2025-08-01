@@ -1,22 +1,33 @@
+
 [
   {
     "id": 1,
     "name": "Semih Sarıçam",
-    "email": "semih.saricam@ode.al"
+    "email": "semih.saricam@ode.al",
+    "password": "123"
   },
   {
     "id": 2,
     "name": "Necati Atlı",
-    "email": "necati.atli@ode.al"
+    "email": "necati.atli@ode.al",
+    "password": "456"
   },
   {
     "id": 3,
     "name": "Mahmut Ekrem",
-    "email": "recaizade.mekrem@ode.al"
+    "email": "recaizade.mekrem@ode.al",
+    "password": "789"
   },
   {
     "id": 4,
     "name": "Furkan Özkan",
-    "email": "furkan.ozkan@ode.al"
+    "email": "furkan.ozkan@ode.al",
+    "password": "abc"
+  },
+  {
+    "id": 5,
+    "name": "Ramazan Bakan",
+    "email": "ramazan.bakan@ode.al",
+    "password": "bkn"
   }
 ]
